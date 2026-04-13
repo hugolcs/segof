@@ -1,0 +1,28 @@
+{
+  "name": "escala-igreja",
+  "version": "1.0.0",
+  "description": "Sistema de Escalas para Igreja com notificações via WhatsApp",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "setup": "node src/database/setup.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.4.3",
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1",
+    "cors": "^2.8.5",
+    "moment": "^2.30.1",
+    "moment-timezone": "^0.5.45",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "keywords": ["igreja", "escala", "voluntários", "whatsapp"],
+  "author": "Igreja",
+  "license": "MIT"
+}
